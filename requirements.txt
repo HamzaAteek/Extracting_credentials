@@ -1,0 +1,33 @@
+# متطلبات مشروع محرك استخراج البيانات الحساسة
+# Requirements for Advanced Credential Extraction Engine
+
+# مكتبات أساسية
+scikit-learn>=1.3.0
+numpy>=1.24.0
+
+# معالجة النصوص
+nltk>=3.8.1
+
+# Named Entity Recognition
+spacy>=3.6.0
+
+# معالجة البيانات (اختياري)
+pandas>=2.0.0
+
+# ملاحظات:
+# 1. بعد تثبيت المتطلبات، قم بتشغيل:
+#    python -m spacy download en_core_web_sm
+#    python -m nltk.downloader punkt stopwords
+#
+# 2. TensorFlow/PyTorch (اختياري للنماذج الأعمق):
+#    tensorflow>=2.13.0
+#    # أو
+#    torch>=2.0.0
+#
+# 3. للاختبارات (اختياري):
+#    pytest>=7.0.0
+#    pytest-cov>=4.0.0
+#
+# 4. قاعدة البيانات:
+#    sqlite3 (مدمج في Python - لا حاجة للتثبيت)
+
